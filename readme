@@ -1,0 +1,11 @@
+Run scripts in this order:
+
+cd working_data
+python3 scripts/aggregate_data.py
+python3 scripts/data_exploration.py
+python3 scripts/kmer_model_training.py
+python3 scripts/precision_recall_analysis.py
+python3 scripts/roc_analysis.py
+python3 scripts/cv_threshold_selection.py
+python3 scripts/unseen_data_evaluation.py
+python3 scripts/kmer_model_inference.py
